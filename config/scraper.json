@@ -1,0 +1,22 @@
+{
+  "maxPages": 3,
+  "retryCount": 3,
+  "delayBetweenRequestsMs": 1500,
+  "browserMode": "chromium",
+  "headless": true,
+  "saveHtmlOnFailure": true,
+  "saveScreenshotOnFailure": true,
+  "selectors": {
+    "productCard": ".product-base",
+    "productUrl": "a[target='_blank']",
+    "brand": ".product-brand",
+    "name": ".product-product",
+    "price": ".product-discountedPrice",
+    "mrp": ".product-strike",
+    "discount": ".product-discountPercentage",
+    "image": "img.img-responsive",
+    "ratingContainer": ".product-ratingsContainer",
+    "ratingValue": ".product-ratingsContainer > span",
+    "ratingCount": ".product-ratingsContainer > span.product-ratingsCount"
+  }
+}

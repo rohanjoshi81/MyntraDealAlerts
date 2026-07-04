@@ -1,0 +1,8 @@
+{
+  "scanIntervalMinutes": 60,
+  "postingWindowStartHour": 9,
+  "postingWindowEndHour": 22,
+  "randomizedPosting": true,
+  "maxPostsPerDay": 12,
+  "randomDelayMaxSeconds": 120
+}

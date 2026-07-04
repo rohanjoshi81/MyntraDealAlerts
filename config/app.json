@@ -1,0 +1,7 @@
+{
+  "mode": "dry_run",
+  "maxPostsPerDay": 10,
+  "cooldownHoursBetweenBrands": 4,
+  "autoRunScheduler": true,
+  "simulateOnScraperFailure": true
+}

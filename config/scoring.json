@@ -1,0 +1,25 @@
+{
+  "weights": {
+    "discount": 0.8,
+    "rating": 5.0,
+    "reviews": 0.05,
+    "brand": 1.0,
+    "historicalPrice": 15,
+    "categoryPriority": 1.0
+  },
+  "hardFilters": {
+    "minRating": 3.8,
+    "minReviews": 10,
+    "minDiscount": 35,
+    "minPrice": 150,
+    "maxPrice": 15000,
+    "requireImage": true,
+    "requirePrice": true,
+    "requireInStock": true
+  },
+  "penalties": {
+    "lowStock": -15,
+    "suspiciousPricing": -10,
+    "unknownBrand": -5
+  }
+}

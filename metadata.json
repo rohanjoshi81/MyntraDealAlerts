@@ -1,0 +1,6 @@
+{
+  "name": "DealPilot",
+  "description": "An automated deal-discovery, scoring, and duplicate-proof publishing pipeline from Myntra to Reddit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+{
+  "affiliateTag": "escPQQp2RW",
+  "urlTemplate": "{canonicalUrl}?utm_source=ugc_affiliate&utm_medium=social_share_pdp&utm_campaign={affiliateTag}&affiliate_id={affiliateTag}",
+  "shortenLinks": false
+}

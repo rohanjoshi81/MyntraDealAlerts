@@ -1,0 +1,10 @@
+{
+  "clientId": "your-reddit-client-id",
+  "clientSecret": "your-reddit-client-secret",
+  "username": "dealpilot_bot",
+  "password": "your-password",
+  "userAgent": "web:dealpilot-bot:v1.0 (by /u/dealpilot_admin)",
+  "subreddit": "MyntraDeals",
+  "titleTemplate": "[Myntra Deal] {brand} {name} at {discount}% OFF - Just ₹{price}! (MRP ₹{mrp})",
+  "textTemplate": "### 🔥 Deal of the Day!\n\n**Product:** {name}\n**Brand:** {brand}\n**Category:** {category}\n**Deal Price:** ₹{price} (MRP: ₹{mrp})\n**Discount:** {discount}% OFF\n**Rating:** {rating} ★ ({reviews} reviews)\n\n👉 [Buy now on Myntra via our affiliate link]({affiliateUrl})\n\n---\n*DealPilot score: {score}/100. Price is at or near its historical low! Note: Prices and stock levels change quickly. Act fast!*"
+}

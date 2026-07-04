@@ -1,0 +1,65 @@
+[
+  {
+    "id": "running_shoes",
+    "name": "Running Shoes",
+    "url": "https://www.myntra.com/men-running-shoes",
+    "priority": 15,
+    "enabled": true
+  },
+  {
+    "id": "sneakers",
+    "name": "Sneakers",
+    "url": "https://www.myntra.com/men-sneakers",
+    "priority": 12,
+    "enabled": true
+  },
+  {
+    "id": "mens_shirts",
+    "name": "Men's Shirts",
+    "url": "https://www.myntra.com/men-casual-shirts",
+    "priority": 10,
+    "enabled": true
+  },
+  {
+    "id": "mens_tshirts",
+    "name": "Men's T-Shirts",
+    "url": "https://www.myntra.com/men-tshirts",
+    "priority": 8,
+    "enabled": true
+  },
+  {
+    "id": "womens_dresses",
+    "name": "Women's Dresses",
+    "url": "https://www.myntra.com/womens-dresses",
+    "priority": 10,
+    "enabled": true
+  },
+  {
+    "id": "watches",
+    "name": "Watches",
+    "url": "https://www.myntra.com/watches",
+    "priority": 14,
+    "enabled": true
+  },
+  {
+    "id": "bags",
+    "name": "Bags",
+    "url": "https://www.myntra.com/bags",
+    "priority": 8,
+    "enabled": true
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty",
+    "url": "https://www.myntra.com/beauty",
+    "priority": 6,
+    "enabled": true
+  },
+  {
+    "id": "perfumes",
+    "name": "Perfumes",
+    "url": "https://www.myntra.com/perfumes",
+    "priority": 15,
+    "enabled": true
+  }
+]

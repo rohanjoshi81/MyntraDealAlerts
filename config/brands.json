@@ -1,0 +1,39 @@
+{
+  "tiers": {
+    "A": {
+      "points": 20,
+      "brands": [
+        "Nike",
+        "Adidas",
+        "Puma",
+        "Crocs",
+        "Levi's",
+        "Skechers",
+        "Tommy Hilfiger",
+        "Fossil",
+        "Calvin Klein",
+        "Casio",
+        "US Polo Assn",
+        "Ray-Ban"
+      ]
+    },
+    "B": {
+      "points": 10,
+      "brands": [
+        "Roadster",
+        "HRX",
+        "Highlander",
+        "WROGN",
+        "Mast & Harbour",
+        "DressBerry",
+        "Anouk",
+        "Sangria",
+        "Tokyo Talkies"
+      ]
+    },
+    "C": {
+      "points": 0,
+      "description": "All other brands"
+    }
+  }
+}
